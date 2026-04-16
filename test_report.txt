@@ -1,0 +1,1 @@
+﻿This is a test medical report. HbA1c: 6.5% (normal), LDL: 100 mg/dL (borderline), Blood Glucose: 120 mg/dL.
